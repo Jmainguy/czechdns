@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.4](https://github.com/Jmainguy/czechdns/compare/v0.0.3...v0.0.4) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([4d12112](https://github.com/Jmainguy/czechdns/commit/4d12112b8ed6cdad6e08bbc9c767c5b3d7964266))
+
 ## [0.0.3](https://github.com/Jmainguy/czechdns/compare/v0.0.2...v0.0.3) (2024-09-17)
 
 
